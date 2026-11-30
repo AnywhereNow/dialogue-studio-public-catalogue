@@ -1,6 +1,6 @@
 {
-  "name": "Public",
-  "updated_at": "2026-11-30T14:29:20Z",
+  "name": "AnywhereNow Public",
+  "updated_at": "2026-11-30T15:22:27Z",
   "modules": [
     {
       "id": "node-red-node-random",

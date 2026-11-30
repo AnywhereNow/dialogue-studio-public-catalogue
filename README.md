@@ -1,6 +1,6 @@
 # Dialogue Studio public catalogue
 
-The [public catalogue index](https://raw.githubusercontent.com/AnywhereNow/dialogue-studio-public-catalogue/main/catalogue.json) lists packages under **Public** in Dialogue Studio. The editor reads the index here; Studio downloads released packages from public npm.
+The [public catalogue index](https://raw.githubusercontent.com/AnywhereNow/dialogue-studio-public-catalogue/main/catalogue.json) lists packages under **AnywhereNow Public** in Dialogue Studio. The editor reads the index here; Studio downloads released packages from public npm.
 
 ## Palettes
 
