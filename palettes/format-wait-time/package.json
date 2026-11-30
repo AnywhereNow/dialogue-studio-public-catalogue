@@ -1,0 +1,17 @@
+{
+  "name": "@anywherenow/node-red-format-wait-time",
+  "version": "1.0.0",
+  "description": "Format an estimated wait in seconds as a short English phrase.",
+  "keywords": ["node-red", "wait-time", "contact-centre"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnywhereNow/dialogue-studio-public-catalogue.git",
+    "directory": "palettes/format-wait-time"
+  },
+  "files": ["format-wait-time.js", "format-wait-time.html", "examples"],
+  "scripts": { "test": "node --test" },
+  "node-red": {
+    "nodes": { "format-wait-time": "format-wait-time.js" }
+  },
+  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" }
+}

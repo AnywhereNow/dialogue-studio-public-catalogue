@@ -1,0 +1,28 @@
+<script type="text/javascript">
+    RED.nodes.registerType("format-wait-time", {
+        category: "function",
+        color: "#dedbd2",
+        defaults: { name: { value: "" } },
+        inputs: 1,
+        outputs: 1,
+        icon: "font-awesome/fa-clock-o",
+        paletteLabel: "format wait time",
+        label: function () { return this.name || "format wait time"; }
+    });
+</script>
+<script type="text/html" data-template-name="format-wait-time">
+    <div class="form-row">
+        <label for="node-input-name">Name</label>
+        <input type="text" id="node-input-name" placeholder="Format wait time">
+    </div>
+</script>
+<script type="text/html" data-help-name="format-wait-time">
+    <p>Formats an existing wait estimate for use in an English message or announcement. It does not calculate the estimate.</p>
+    <h3>Input</h3>
+    <p>Set <code>msg.payload</code> to a non-negative whole number of seconds. Use a number, not text.</p>
+    <h3>Output</h3>
+    <p>Replaces <code>msg.payload</code> with a phrase and preserves the other message fields.
+    Zero becomes "no estimated wait"; 1 to 59 seconds becomes "less than a minute".
+    Longer waits are rounded to the nearest minute: 185 seconds becomes "about 3 minutes".</p>
+    <p>Invalid input produces no output. Use a Catch node to handle the error.</p>
+</script>

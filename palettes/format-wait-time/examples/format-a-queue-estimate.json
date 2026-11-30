@@ -1,0 +1,6 @@
+[
+  {"id":"wait-demo-tab","type":"tab","label":"Format a queue estimate"},
+  {"id":"wait-demo-input","type":"inject","z":"wait-demo-tab","name":"185 seconds","props":[{"p":"payload"}],"payload":"185","payloadType":"num","x":120,"y":100,"wires":[["wait-demo-format"]]},
+  {"id":"wait-demo-format","type":"format-wait-time","z":"wait-demo-tab","name":"","x":320,"y":100,"wires":[["wait-demo-output"]]},
+  {"id":"wait-demo-output","type":"debug","z":"wait-demo-tab","name":"Formatted wait","active":true,"tosidebar":true,"complete":"payload","targetType":"msg","x":520,"y":100,"wires":[]}
+]
