@@ -1,6 +1,6 @@
 {
-  "name": "AnywhereNow Test",
-  "updated_at": "2026-11-30T14:01:41Z",
+  "name": "Public",
+  "updated_at": "2026-11-30T14:29:20Z",
   "modules": [
     {
       "id": "node-red-node-random",
